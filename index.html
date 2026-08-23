@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="clock-shell">
+      <div class="clock-card" aria-live="polite">
+        <div class="date-row">
+          <span id="dayName">Monday</span>
+          <span id="dateText">August 23, 2026</span>
+        </div>
+
+        <div class="time-row" aria-label="Current time">
+          <span id="hours" class="time-part">00</span>
+          <span class="separator">:</span>
+          <span id="minutes" class="time-part">00</span>
+          <span class="separator">:</span>
+          <span id="seconds" class="time-part">00</span>
+        </div>
+
+        <div class="footer-row">
+          <span id="timezone">Local Time</span>
+          <span id="ampm">AM</span>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
